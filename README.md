@@ -29,4 +29,4 @@ Badania przeprowadzono na dwóch typach obwodów dla 5, 10 i 20 kubitów:
 * `Transpilacja_krotka_prezentacja_30min.pptx` - Prezentacja podsumowująca projekt.
 
 ---
-*Projekt zrealizowany w ramach przedmiotu Wstęp do Informatyki Kwantowej.*
+*Projekt zrealizowany w ramach przedmiotu Wstęp do Informatyki Kwantowej, Politechnika Wrocławska.*
